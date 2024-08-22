@@ -11,6 +11,8 @@ de decisões) para a empresa, denominado ERP1. Ele será modelado por intermédi
 Nosso sistema irá permitir o gerenciamento centralizado de produtos, clientes e vendas,
 garantindo a integridade de acessibilidade de informações, que é o que a empresa precisa.
 
+Assim, nossos principais usuários serão os atendentes da loja, os vendedores e os responsáveis pelo estoque.
+
 Focaremos em três pontos principais:
 
 • Gestão de produtos;
