@@ -4,10 +4,12 @@ Fomos contratados por vocês, Mobile Eletronics, empresa de pequeno porte especi
 
 Com o crescimento das vendas e com a expansão do nosso catálogo de produtos, vocês tem enfrentado desafios na gestão eficiente dos processos operacionais, como gestão de estoque, clientes e vendas.
 
-Para superar esses desafios, iremos desenvolver um ERP para a empresa - ERP1 - que será modelado por intermédio da linguagem UML. 
+Para superar esses desafios, iremos desenvolver um ERP (que é um sistema integrado de gestão empresarial que centraliza e automatiza
+processos de negócios, como finanças, recursos humanos, produção e vendas, melhorando a eficiência e a tomada
+de decisões) para a empresa, denominado ERP1. Ele será modelado por intermédio da linguagem UML.
 
-Esse sistema irá permitir o gerenciamento centralizado de produtos, clientes e vendas,
-garantindo a integridade de acessibilidade de informações.
+Nosso sistema irá permitir o gerenciamento centralizado de produtos, clientes e vendas,
+garantindo a integridade de acessibilidade de informações, que é o que a empresa precisa.
 
 Focaremos em três pontos principais:
 
