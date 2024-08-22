@@ -1,20 +1,21 @@
-Olá, seja bem vindo à primeira página da consultoria da empresa MackTotvs, do grupo "Bug Busters" da sala 04N!
+Olá e bem-vindo à introdução da consultoria da empresa MackTotvs, do grupo "Bug Busters" da sala 04N!
 
-Fomos contratados por vocês, Mobile Eletronics, empresa de pequeno porte especializada na venda de produtos eletrônicos, como computadores, smartphones, tablets e acessórios diversos, cujo atendimento pode ser tanto on-line quanto físico.
+Fomos contratados pela Mobile Eletronics, uma empresa de pequeno porte especializada na venda de produtos eletrônicos, como computadores, smartphones, tablets e acessórios diversos. A empresa realiza atendimentos tanto online quanto físicos e tem experimentado um crescimento significativo em vendas e expansão do catálogo de produtos.
 
-Com o crescimento das vendas e com a expansão do nosso catálogo de produtos, vocês tem enfrentado desafios na gestão eficiente dos processos operacionais, como gestão de estoque, clientes e vendas.
+Para lidar com os desafios associados a essa expansão, como a gestão de estoque, clientes e vendas, estamos desenvolvendo um sistema ERP personalizado para a Mobile Eletronics, chamado ERP1. Esse sistema integrado de gestão empresarial centraliza e automatiza processos de negócios, incluindo finanças, recursos humanos, produção e vendas, com o objetivo de melhorar a eficiência operacional e a tomada de decisões.
 
-Para superar esses desafios, iremos desenvolver um ERP (que é um sistema integrado de gestão empresarial que centraliza e automatiza
-processos de negócios, como finanças, recursos humanos, produção e vendas, melhorando a eficiência e a tomada
-de decisões) para a empresa, denominado ERP1. Ele será modelado por intermédio da linguagem UML.
+O ERP1 será projetado usando a linguagem UML para garantir um modelo claro e estruturado. Nosso sistema proporcionará um gerenciamento centralizado de produtos, clientes e vendas, assegurando a integridade e a acessibilidade das informações.
 
-Nosso sistema irá permitir o gerenciamento centralizado de produtos, clientes e vendas,
-garantindo a integridade de acessibilidade de informações, que é o que a empresa precisa.
+Os principais usuários do ERP1 serão:
 
-Assim, nossos principais usuários serão os atendentes da loja, os vendedores e os responsáveis pelo estoque.
+• Atendentes da loja: que utilizarão o sistema para registrar e acompanhar as interações com os clientes.
+• Vendedores: que gerenciarão as transações de vendas e acessarão informações sobre produtos e clientes.
+• Responsáveis pelo estoque: que controlarão o inventário e farão a reposição de produtos conforme necessário.
 
-Focaremos em três pontos principais:
+E nosso foco será em três áreas principais:
 
-• Gestão de produtos;
-• Gestão de clientes;
-• Gestão de vendas.
+• Gestão de Produtos: controle de inventário, categorização e atualização de informações dos produtos.
+• Gestão de Clientes: registro e acompanhamento das interações com os clientes, incluindo histórico de compras e preferências.
+• Gestão de Vendas: processamento de transações de vendas, emissão de recibos e relatórios de desempenho.
+
+Estamos ansiosos para trabalhar com a Mobile Eletronics e implementar uma solução que atenderá às suas necessidades e promoverá um crescimento sustentável!
