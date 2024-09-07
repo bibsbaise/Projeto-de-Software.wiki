@@ -22,8 +22,8 @@ Descrição do Caso de Uso 2: FORNECER DESCONTOS
 
 Descrição do Caso de Uso 3: REGISTRAR VENDAS
   - Ator: Vendedor
-  - Descrição: O vendedor da loja poderá registrar no sistema quantos produtos vende por dia para que sua comissão mensal seja calculada com base nessas vendas.
-  - Regra de Negócio: As vendas registradas devem ser validadas ao final de cada dia, e o sistema calcula a comissão com base em uma porcentagem predefinida.
+  - Descrição: O vendedor da loja poderá registrar no sistema quantos produtos vende por dia para que sua comissão mensal seja calculada com base nessas vendas, e também para atualizar o estoque.
+  - Regra de Negócio: As vendas registradas devem ser validadas ao final de cada dia, e o sistema calcula a comissão com base em uma porcentagem predefinida. A quantidade no estoque deve ser atualizada imediatamente após o registro.
   - Includes: Logar no Sistema
 
 
@@ -31,6 +31,7 @@ Descrição do Caso de Uso 4: CADASTRAR ESTOQUE
   - Ator: Responsável pelo estoque
   - Descrição: O responsável pelo estoque poderá cadastrar no sistema todos os produtos disponíveis na loja e suas respectivas quantidades.
   - Regra de Negócio: O sistema deve permitir atualizar as quantidades conforme novas entregas ou saídas de produtos ocorram, garantindo a precisão dos registros.
+  - Extends: Registrar Vendas
   - Includes: Logar no Sistema
 
 
