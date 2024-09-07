@@ -99,3 +99,12 @@ Descrição do Caso de Uso 13: CRIAR RELATÓRIOS DE DESEMPENHO
 disponibilizados ao gerente para tomada de decisão sobre bônus e incentivos.
   - Regra de Negócio: O sistema deve consolidar as informações em formato de relatório ao final de cada mês, garantindo precisão nos dados e facilitando a análise. O relatório deve ser
 visualizado apenas pelo gerente, e deve ser arquivado por um período mínimo, conforme as políticas da empresa.
+
+Descrição do Caso de Uso 14: CALCULAR COMISSÃO DE VENDAS
+  - Ator: Sistema
+  - Descrição: O sistema deverá calcular automaticamente a comissão do vendedor com base nas vendas registradas ao longo de um período (geralmente um mês). A comissão será calculada conforme
+  as regras de comissionamento da loja, que podem variar de acordo com o tipo de produto ou valor total de vendas.
+  - Regra de Negócio: A comissão será um percentual fixo ou variável, conforme a política da empresa. O sistema deverá considerar apenas vendas confirmadas e calcular a comissão acumulada,
+  permitindo ao gerente acessar esses valores para fornecer bonificações no final do período.
+  - Includes: Registrar Vendas
+  - Extends: Gerar Relatórios de Desempenho
